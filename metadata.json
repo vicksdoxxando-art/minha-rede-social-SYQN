@@ -1,6 +1,5 @@
 {
   "name": "SYNQ",
-  "description": "Dark-mode super-app combining social reels, stories, live camera, bio & Spotify music widgets, real-time messaging & Watch Party cinema, and a live crypto tracker.",
-  "requestFramePermissions": ["camera", "microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "description": "Superaplicativo social, Reels, Chat e Criptomoedas.",
+  "requestFramePermissions": ["camera", "microphone"]
 }
